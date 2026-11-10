@@ -1,0 +1,51 @@
+public class Main {
+    public static void main(String[] args) {
+        System.out.println("Ex 1");
+        AdjacencyMatrix am = new AdjacencyMatrix("inputAM.txt");
+        System.out.println("(a) Print Adjacency Matrix:");
+        am.printGraph();
+        System.out.println("(b) Number of vertices: " + am.countVertices());
+        System.out.println("(c) Number of edges: " + am.countEdges());
+        System.out.print("(d) ");
+        am.enumerateNeighbors(1);
+        System.out.println("(e) Edge (1, 2) exists: " + am.hasEdge(1, 2));
+        System.out.println("    Edge (0, 5) exists: " + am.hasEdge(0, 5));
+        System.out.println();
+        AdjacencyList al = new AdjacencyList("inputAL.txt");
+        System.out.println("Ex 2");
+        System.out.println("(a) Print Adjacency List:");
+        al.printGraph();
+        System.out.println("(b) Number of vertices: " + al.countVertices());
+        System.out.println("(c) Number of edges: " + al.countEdges());
+        System.out.print("(d) ");
+        al.enumerateNeighbors(1);
+        System.out.println("(e) Edge (1, 2) exists: " + al.hasEdge(1, 2));
+        System.out.println("    Edge (0, 5) exists: " + al.hasEdge(0, 5));
+        System.out.println();
+        EdgeList el = new EdgeList("inputEL.txt");
+        System.out.println("Ex 3");
+        System.out.println("(a) Print Edge List (w u v):");
+        el.printGraph();
+        System.out.println("(b) Number of vertices: " + el.countVertices());
+        System.out.println("(c) Number of edges: " + el.countEdges());
+        System.out.print("(d) ");
+        el.enumerateNeighbors(2);
+        System.out.println("(e) Edge (2, 3) exists: " + el.hasEdge(2, 3));
+        System.out.println("    Edge (1, 4) exists: " + el.hasEdge(1, 4));
+        System.out.println();
+        AdjacencyList convertedAL = am.convertToAL();
+        System.out.println("Ex 4");
+        System.out.println("Converted Adjacency List from AM:");
+        convertedAL.printGraph();
+        System.out.println();
+        System.out.println("Ex 5");
+        System.out.print("(a) BFS traversal starting from 0: ");
+        am.BFS(0);
+        System.out.print("(b) DFS (recursion) starting from 0: ");
+        am.DFS(0);
+        System.out.print("(c) DFS (using Stack) starting from 0: ");
+        am.DFS_stack(0);
+        System.out.println("(d) Is vertex 6 reachable from vertex 0: " + am.isReachable(0, 6));
+        System.out.println("    Is vertex 6 reachable from vertex 3: " + am.isReachable(3, 6));
+    }
+}
