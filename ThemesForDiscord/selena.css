@@ -1,5 +1,5 @@
 /**
- * @name New Rem Theme
+ * @name selena
  * @author ShadowDevilsAvenged
  * @description Newer Rem theme for my return
  * @version 7.2
@@ -7,18 +7,27 @@
 
 body,
 #app-mount,
+.appMount_gEkNtR,
 .app__160d8 {
-    background-image: linear-gradient(rgba(0, 0, 0, 0.75), rgba(0, 0, 0, 0.75)), url("https://raw.githubusercontent.com/DasTarrVn/Homework/main/Pic/1405825.jpg") !important;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.75), rgba(0, 0, 0, 0.75)), url("https://raw.githubusercontent.com/DasTarrVn/Homework/main/ThemesForDiscord/1405825.jpg") !important;
     background-size: cover !important;
     background-position: center !important;
     background-repeat: no-repeat !important;
+    background-attachment: fixed !important;
     background-color: transparent !important;
 }
 
+.app_QbT-Jy,
+.bg_Fd0FEH,
+.refresh-fast-follow-guild-bg .bg_Fd0FEH,
+.layers_Fd0FEH,
+.layers_QbT-Jy,
+.layer_Fd0FEH,
 .layers__160d8 {
-    background-color: transparent !important;
+    background: transparent !important;
 }
 
+:root,
 .visual-refresh,
 .theme-dark,
 .theme-darker,
@@ -26,19 +35,52 @@ body,
     --background-base-lowest: transparent !important;
     --background-base-lower: transparent !important;
     --background-base-low: transparent !important;
+    --app-frame-background: transparent !important;
+    --background-gradient-app-frame: none !important;
+    --background-gradient-chat: none !important;
+    --background-gradient-high: none !important;
+    --background-gradient-higher: none !important;
+    --background-gradient-highest: none !important;
+    --background-gradient-low: none !important;
+    --background-gradient-lower: none !important;
+    --background-gradient-lowest: none !important;
+    --chat-background-default: transparent !important;
+    --custom-channel-members-bg: transparent !important;
+    --__header-bar-background: transparent !important;
     --bg-base-primary: transparent !important;
     --bg-base-secondary: transparent !important;
     --bg-base-tertiary: transparent !important;
-    --chat-background-default: transparent !important;
 }
 
+.base_pog62O,
+.content_pog62O,
+.page_pog62O,
+.wrapper_5dqHTG,
+.refresh-fast-follow-guild-bg .wrapper_5dqHTG,
+.sidebar_pog62O,
+.sidebarList_pog62O,
+.scroller_Bce46W,
+.privateChannels_u88IQl,
+.chat_z_gUBg,
+.chatContent_z_gUBg,
+.title_z_gUBg,
+.container_zrUwGA,
+.container_86es0b,
+.members_86es0b,
+.theme-dark .themed_ybUK7Z,
 [class*="bg_"],
-[class*="base_"],
 [class*="page_"],
 [class*="sidebarList_"],
-[class*="chatContent_"],
-[class*="title_"] {
-    background-color: transparent !important;
+[class*="chatContent_"] {
+    background: transparent !important;
+}
+
+.sidebar_pog62O:after {
+    background: none !important;
+}
+
+.panels_pog62O {
+    background: rgba(0, 0, 0, 0.45) !important;
 }
 
 .container_fb64c9
@@ -1934,10 +1976,12 @@ body,
     background-color: rgba(0, 0, 0, .59) !important;
 }
 
+/* Removed truncated DevTools asset URL:
 .avatar_ccc074 {
     -webkit-mask: url(/assets/495e7ca….svg);
     mask: url(/assets/495e7ca….svg);
 }
+*/
 
 .avatar_ccc074 foreignObject,
 .member__55269 .avatar-rUnPfv foreignObject {
@@ -3120,18 +3164,18 @@ body,
     color: white;
 }
 
-.visual-refresh .reactionf8896c {
+.visual-refresh .reaction_f8896c {
     border-radius: 7px;
     background: rgba(0, 0, 0, .25);
     border: 3px solid #242424;
 }
 
-.visual-refresh .reactionf8896c:hover {
+.visual-refresh .reaction_f8896c:hover {
     background-color: rgba(0, 0, 0, .55);
     border: 3px outset #242424;
 }
 
-.visual-refresh .reactionf8896c.reactionMe_f8896c {
+.visual-refresh .reaction_f8896c.reactionMe_f8896c {
     background: rgba(97, 164, 216, .48);
     border: 3px inset #61a5d8;
 }
